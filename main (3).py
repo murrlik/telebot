@@ -43,8 +43,9 @@ def main_menu(message):
     button2 = types.KeyboardButton('Кнопка 2')
     button3 = types.KeyboardButton('Кнопка 3')
     button4 = types.KeyboardButton('Кнопка 4')
+    button5 = types.KeyboardButton('Кнопка 5')
     markup.add(button1, button2)
-    markup.add(button3, button4)
+    markup.add(button3, button4, button5)
     bot.send_message(message.chat.id, '...', reply_markup=markup)
 
 
